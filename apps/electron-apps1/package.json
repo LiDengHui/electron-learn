@@ -1,0 +1,26 @@
+{
+  "name": "electron-apps1",
+  "version": "1.0.0",
+  "description": "Electron app using VSCode IChannel architecture",
+  "main": "./out/main.js",
+  "scripts": {
+    "start": "npm run build && electron .",
+    "build": "node build.js",
+    "compile": "tsc -p ./",
+    "watch": "tsc -w -p ./"
+  },
+  "keywords": [
+    "electron",
+    "vscode",
+    "ichannel"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^latest",
+    "typescript": "^latest"
+  },
+  "dependencies": {
+    "vscode": "^latest"
+  }
+}

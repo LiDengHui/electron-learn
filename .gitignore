@@ -1,199 +1,27 @@
 ```
 # Dependencies
 node_modules/
-.pnpm-store/
 
-# Build outputs
+# Build artifacts
 dist/
 build/
-target/
+*.js
+*.ts
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 
-# Environment variables
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# IDE
+# Editors
 .vscode/
 .idea/
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# TypeScript/JavaScript
-*.tsbuildinfo
-*.js.map
-*.d.ts.map
-
-# Temporary files
-*.tmp
-*.temp
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-.pytest_cache/
-.mypy_cache/
-.tox/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.env/
-
-# Electron
-electron/
-.electron/
-
-# Vite
-.vite/
-
-# Vue
-.vue/
-
-# TypeScript
-*.tsbuildinfo
-node_modules/.cache/tsbuildinfo.json
-
-# Package manager
-node_modules/
-.pnpm/
-pnpm-lock.yaml
-
-# System
-.DS_Store
-Thumbs.db
-*.DS_Store
-ehthumbs.db
-Icon?
-ipch/
-*.orig
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
-
-# Coverage directory used by tools like istanbul
-coverage/
-
-# nyc test coverage
-.nyc_output
-
-# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
-.grunt
-
-# Bower dependency directory (https://bower.io/)
-bower_components
-
-# node-waf configuration
-.lock-wscript
-
-# Compiled binary addons (https://nodejs.org/api/addons.html)
-build/Release
-
-# Dependency directories
-node_modules/
-jspm_packages/
-
-# TypeScript v1 declaration files
-typings/
-
-# TypeScript cache
-*.tsbuildinfo
-
-# Optional npm cache directory
-.npm
-
-# Optional eslint cache
-.eslintcache
-
-# Optional REPL history
-.node_repl_history
-
-# Output of 'npm pack'
-*.tgz
-
-# Yarn Integrity file
-.yarn-integrity
-
-# dotenv environment variables file
-.env
-
-# next.js build output
-.next/
-
-# nuxt.js build output
-.nuxt/
-
-# vuepress build output
-.vuepress/dist
-
-# Serverless directories
-.serverless/
-
-# FuseBox cache
-.fusebox/
-
-# DynamoDB Local files
-.dynamodb/
-
-# TernJS port file for the editor
-.tern-port
-
-# Stores VSCode versions used for testing VSCode extensions
-.vscode-test
-
-# yarn v2
-.yarn/
-.pnp.*
-
-# pnpm
-node_modules/.pnpm/
-
-# Vite
-.svelte-kit/
-vite.config.*.timestamp-*.*
-
-# Electron
-.electron/
-electron/
-
-# ts-node
-node_modules/.cache/ts-node
-
-# vue-tsc
-node_modules/.cache/vue-tsc
-
 ```
