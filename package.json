@@ -1,0 +1,30 @@
+{
+  "name": "electron-vue-vite-ts-monorepo",
+  "version": "1.0.0",
+  "description": "Electron + Vue + Vite + TypeScript monorepo with VSCode-like communication system",
+  "main": "index.js",
+  "scripts": {
+    "dev": "pnpm --parallel --filter \"./packages/*\" run dev",
+    "build": "pnpm --filter \"./packages/*\" run build",
+    "install": "pnpm install"
+  },
+  "keywords": [
+    "electron",
+    "vue",
+    "vite",
+    "typescript",
+    "monorepo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vue": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}
